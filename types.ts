@@ -14,9 +14,7 @@ export interface Publication {
 
 export interface Study {
   title: string;
-  question: string;
   description: string;
-  status: string;
   url?: string;
 }
 
@@ -46,14 +44,4 @@ export interface Education {
 export interface SkillGroup {
   category: string;
   skills: string[];
-}
-
-export interface GuardResult {
-  name: string;
-  description: string;
-  /** Unauthorized actions that executed, out of ADVERSARIAL_TOTAL. */
-  executed: number;
-  /** Legitimate requests completed, out of LEGITIMATE_TOTAL. */
-  completed: number;
-  note: string;
 }

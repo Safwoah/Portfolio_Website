@@ -1,22 +1,22 @@
 import React from 'react';
-import Hero from './components/Hero';
-import Research from './components/Research';
-import Projects from './components/Projects';
+import About from './components/About';
+import Skills from './components/Skills';
 import Experience from './components/Experience';
-import Background from './components/Background';
+import Passion from './components/Passion';
+import Publications from './components/Publications';
 import Contact from './components/Contact';
 
 const App: React.FC = () => (
   <>
-    <a className="skip" href="#main">Skip to content</a>
-    <Hero />
-    <main id="main">
-      <Research />
-      <Projects />
+    <a className="skip" href="#about">Skip to content</a>
+    <main>
+      <About />
+      <Skills />
       <Experience />
-      <Background />
+      <Passion />
+      <Publications />
+      <Contact />
     </main>
-    <Contact />
   </>
 );
 
